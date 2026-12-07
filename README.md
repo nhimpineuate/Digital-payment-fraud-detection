@@ -46,7 +46,7 @@ PaySim -> prepare (history features) -> time-based split -> engineered features 
 
 ![Overview](images/overview.png)
 ![Screening](images/screenng.png)
-![Performance](images/performanc.png)
+![Performance](images/performance.png)
 
 ## Results
 
